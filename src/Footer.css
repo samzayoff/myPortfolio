@@ -28,4 +28,7 @@
     .bold{
         font-size: small;
     }
+    .footer{
+        justify-content: center;
+    }
 }

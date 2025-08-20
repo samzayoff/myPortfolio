@@ -4,7 +4,8 @@ function Header({ setActiveSection }) {
   return (
     <div className="nav">
       <div>
-        <h3>Sameer Khan</h3>
+        <h3>My Portfolio
+        </h3>
       </div>
       <div>
         <ul>

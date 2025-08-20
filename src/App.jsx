@@ -11,8 +11,8 @@ function App() {
   const [activeSection, setActiveSection] = useState("Home");
 
   return (
-    <>
-      <Header setActiveSection={setActiveSection}  />
+    <div className="first">
+      <Header setActiveSection={setActiveSection} />
 
       <div className="main">
         {activeSection === "Home" && <Home />}
@@ -21,10 +21,8 @@ function App() {
         {activeSection === "Contact" && <Contact />}
       </div>
 
-
-
       <Footer className="footer" />
-    </>
+    </div>
   );
 }
 
