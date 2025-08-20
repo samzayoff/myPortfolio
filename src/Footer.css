@@ -1,10 +1,31 @@
 .p{
     text-align: center;
-    color: rgb(6, 9, 12);
-    font-weight: bold;
-    position: relative;
     font-size: larger;
+    
+}
+
+.footer{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
     background-color: #f71313;
     padding: 10px;
     margin-top: 20px;
+    color: rgb(6, 9, 12);
+}
+
+.bold{
+    font-weight: bold;
+}
+
+@media (max-width : 768px) {
+    .p{
+        font-size: smaller;
+    }
+
+    .bold{
+        font-size: small;
+    }
 }
